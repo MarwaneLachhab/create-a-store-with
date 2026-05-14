@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Linen carryall bag illustration">
+  <rect width="256" height="256" rx="32" fill="#e8eee7"/>
+  <path d="M68 94h120l14 106H54L68 94z" fill="#c8aa7e"/>
+  <path d="M85 94c4-34 24-51 43-51s39 17 43 51" fill="none" stroke="#335a43" stroke-width="12" stroke-linecap="round"/>
+  <path d="M77 111h102l10 75H67l10-75z" fill="#f7f4ed"/>
+  <path d="M93 134h70M96 158h64" stroke="#bf6f54" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="90" cy="102" r="7" fill="#d8a53a"/>
+  <circle cx="166" cy="102" r="7" fill="#d8a53a"/>
+</svg>

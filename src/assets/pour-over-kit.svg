@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Pour-over coffee kit illustration">
+  <rect width="256" height="256" rx="32" fill="#f0eee8"/>
+  <path d="M83 90h90l-17 45h-56L83 90z" fill="#426f8e"/>
+  <path d="M97 135h62l13 69H84l13-69z" fill="#f7f4ed" stroke="#335a43" stroke-width="10"/>
+  <path d="M109 89l10-36h39l10 36" fill="#d8a53a"/>
+  <path d="M116 158h38M112 180h47" stroke="#bf6f54" stroke-width="9" stroke-linecap="round"/>
+  <path d="M178 155c24 1 25 38 1 41" fill="none" stroke="#335a43" stroke-width="10" stroke-linecap="round"/>
+</svg>

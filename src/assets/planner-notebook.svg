@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Planner notebook illustration">
+  <rect width="256" height="256" rx="32" fill="#f3eee7"/>
+  <path d="M73 45h112c10 0 18 8 18 18v130c0 10-8 18-18 18H73V45z" fill="#426f8e"/>
+  <path d="M57 62c0-9 7-17 17-17h15v166H74c-10 0-17-8-17-18V62z" fill="#bf6f54"/>
+  <path d="M104 82h70M104 112h70M104 142h52" stroke="#f7f4ed" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="83" cy="83" r="7" fill="#d8a53a"/>
+  <circle cx="83" cy="126" r="7" fill="#d8a53a"/>
+  <circle cx="83" cy="169" r="7" fill="#d8a53a"/>
+</svg>

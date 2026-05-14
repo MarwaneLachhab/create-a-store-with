@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Task lamp illustration">
+  <rect width="256" height="256" rx="32" fill="#e8edf1"/>
+  <path d="M96 188h72" stroke="#17201a" stroke-width="14" stroke-linecap="round"/>
+  <path d="M132 82l-30 52 40 24 32-54-42-22z" fill="#d8a53a"/>
+  <path d="M113 133l-29 55M143 158l-9 30" stroke="#335a43" stroke-width="12" stroke-linecap="round"/>
+  <path d="M126 73c14-24 42-22 56-1l-45 30-11-29z" fill="#426f8e"/>
+  <path d="M167 68l19-18" stroke="#bf6f54" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="84" cy="190" r="15" fill="#bf6f54"/>
+</svg>

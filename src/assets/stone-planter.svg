@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Stone planter illustration">
+  <rect width="256" height="256" rx="32" fill="#eef1ea"/>
+  <path d="M92 106c-28-23-20-51 5-61 24 22 24 47 3 72" fill="#6e8f77"/>
+  <path d="M127 103c-4-38 17-58 45-54 7 35-9 56-45 65" fill="#335a43"/>
+  <path d="M152 116c26-26 55-21 66 2-22 25-46 27-72 8" fill="#6e8f77"/>
+  <path d="M79 121h98l-14 79H93l-14-79z" fill="#b9b4aa"/>
+  <path d="M88 121h80" stroke="#17201a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M101 150h53" stroke="#f7f4ed" stroke-width="9" stroke-linecap="round"/>
+</svg>

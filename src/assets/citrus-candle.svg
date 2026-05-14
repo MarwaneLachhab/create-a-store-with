@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Citrus candle illustration">
+  <rect width="256" height="256" rx="32" fill="#f5ede6"/>
+  <path d="M87 93h82l-10 105H97L87 93z" fill="#f7f4ed" stroke="#335a43" stroke-width="10"/>
+  <path d="M92 94h72" stroke="#17201a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M128 82c-14-15-9-30 0-42 13 14 20 30 0 42z" fill="#d8a53a"/>
+  <path d="M128 96V73" stroke="#17201a" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="128" cy="148" r="24" fill="#bf6f54"/>
+  <path d="M111 148h34M128 131v34" stroke="#f7f4ed" stroke-width="8" stroke-linecap="round"/>
+</svg>
