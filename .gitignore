@@ -3,6 +3,9 @@ dist/
 .vite/
 .env
 .env.*
+linkedin-post.txt
+linkedin-post-final.txt
+codex-daily-prompt.txt
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
