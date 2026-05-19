@@ -11,6 +11,18 @@ A polished React + Vite storefront with a built-in admin dashboard. The project 
 - Local SVG product artwork and localStorage persistence for a realistic demo flow.
 - Accessible labels, keyboard-friendly controls, and mobile layouts.
 
+## Screenshots
+
+These screenshots are captured from the production build and checked by AI for blank, broken, or badly cropped output.
+
+### Desktop
+
+![Desktop screenshot](docs/screenshots/desktop.png)
+
+### Mobile
+
+![Mobile screenshot](docs/screenshots/mobile.png)
+
 ## How to Run Locally
 
 ```bash
@@ -31,7 +43,12 @@ npm run build
 ```text
 .
 |-- docs/
-|   `-- BUILD_NOTES.md
+|   |-- BUILD_NOTES.md
+|   |-- SCREENSHOT_QA.json
+|   |-- SCREENSHOTS.md
+|   `-- screenshots/
+|       |-- desktop.png
+|       `-- mobile.png
 |-- src/
 |   |-- assets/
 |   |   `-- Product SVG artwork
@@ -41,7 +58,6 @@ npm run build
 |-- index.html
 |-- package.json
 |-- vite.config.js
-|-- linkedin-post.txt
 `-- README.md
 ```
 
